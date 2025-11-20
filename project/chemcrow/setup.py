@@ -26,7 +26,7 @@ setup(
         "paper-qa==1.1.1",
         "google-search-results",
         "langchain>=0.0.234,<=0.0.275",
-        "langchain_core==0.0.1",
+        "langchain_core==0.3.80",
         "nest_asyncio",
         "tiktoken",
         "rmrkl",
